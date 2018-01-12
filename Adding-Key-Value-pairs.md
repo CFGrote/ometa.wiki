@@ -9,7 +9,7 @@ The script `Add Key Val` provides a number of ways to add key value pairs to dat
 1. Select a dataset or several data sets (by holding shift/command).
 2. Click the run script icon [[/images/runscript_icon.png|Run script]].
 3. Select MIF > `Add Key Val..`.
-4. Click the refresh icon [[images/refresh_icon.png|Refresh]] to see the changes.
+4. Click the refresh icon [[/images/refresh_icon.png|Refresh]] to see the changes.
 
 ## Adding global key-value pairs
 A set of key-value pairs can be added to dataset and every image contained in the data set. 
@@ -17,7 +17,7 @@ This is useful for including metadata common to the entire data set.  For exampl
 
 To do this add the line `# global key-value` to the `Dataset Details`and below this list the key-value pairs separated by a `:` . 
 
-For example, to add details about the lab book add the following to `Dataset Details` text box clicking on the edit icon [[images/edit_icon.png|Edit]] . 
+For example, to add details about the lab book add the following to `Dataset Details` text box clicking on the edit icon [[/images/edit_icon.png|Edit]] . 
 
 	 # global key-value
 	 labbook_ID   : 10 
