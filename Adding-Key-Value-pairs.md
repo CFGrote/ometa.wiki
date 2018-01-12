@@ -18,8 +18,8 @@ For example, to add details about the lab book add the following to `Dataset Det
 	 labbook_ID  : 10 
 	 labbook_page : 45 
 
-The web client should look something like [this](/images/description_global_kv.png).
+The web client should look something like [this](images/description_global_kv.png).
 
 When the script is run the key-value pairs are added to the dataset(s) and to all the images contained in the dataset(s).
 
-The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](/images/result_global_kv.png)  
+The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](images/result_global_kv.png)  
