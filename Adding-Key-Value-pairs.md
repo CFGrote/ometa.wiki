@@ -9,7 +9,7 @@ The script `Add Key Val` provides a number of ways to add key value pairs to dat
 1. Select a dataset or several data sets (by holding shift/command).
 2. Click the run script icon [[/images/runscript_icon.png|Run script]].
 3. Select MIF > `Add Key Val..`.
-4. Click the refresh icon [[/images/refresh_icon.png|Refresh]] to see the changes.
+4. Click the refresh icon [[images/refresh_icon.png|Refresh]] to see the changes.
 
 ## Adding global key-value pairs
 A set of key-value pairs can be added to dataset and every image contained in the data set. 
