@@ -15,4 +15,4 @@ For example, to add details about the lab book include
 	 # global key-value
 	 labbook_ID  : 10 
 	 labbook_page : 45 
-The web client should look something like [Project Presentation](images/description_global_kv.png "Project)
+The web client should look something like [Project Presentation](images/description_global_kv.png "Project")
