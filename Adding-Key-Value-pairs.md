@@ -17,7 +17,7 @@ This is useful for including metadata common to the entire data set.  For exampl
 
 To do this add the line `# global key-value` to the `Dataset Details`and below this list the key-value pairs separated by a `:` . 
 
-For example, to add details about the lab book add the following to `Dataset Details` text box clicking on the edit icon [[/images/edit_icon.png|Edit]] . 
+For example, to add details about the lab book add the following to `Dataset Details` text box clicking on the edit icon [[images/edit_icon.png|Edit]] . 
 
 	 # global key-value
 	 labbook_ID   : 10 
