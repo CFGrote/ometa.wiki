@@ -1,6 +1,8 @@
 Key-value pairs are a flexible way to store metadata.
 The script `Add Key Val` provides a number of ways to add key value pairs to datasets and images in OMERO.
 
+[Running the script](#Running-the-script)
+
 ## Running the script
 1. Select a dataset or several data sets (by holding shift/command).
 2. Click the run script icon [[/images/runscript_icon.png|Run script]].
