@@ -4,7 +4,7 @@ The script `Add Key Val` provides a number of ways to add key value pairs to dat
 ### Running the script
 1. Select a dataset
 2. Click the run script icon [[/images/runscript_icon.png|Run script]]
-3. Select MIF > `Add Key Val..`
+3. Select `MIF > Add Key Val..`
 
 ### Adding global key-value pairs
 The 
