@@ -22,4 +22,4 @@ The web client should look something like [this](images/description_global_kv.pn
 
 When the script is run the key-value pairs are added to the dataset(s) and to all the images contained in the dataset(s).
 
-The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](images/result_global_kv.png)  
+The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](images/result_global_kv.jpg)  
