@@ -10,9 +10,10 @@ The script `Add Key Val` provides a number of ways to add key value pairs to dat
 A set of key-value pairs can be added to dataset and every image contained in the data set.
 To do this add the line `# global key-value` to the Description field of the dataset and below this list the key-value pairs separated by a `:` .  
 
-For example, to add details about the lab book include [home](Home.md)
+For example, to add details about the lab book include:
 
 	 # global key-value
 	 labbook_ID  : 10 
 	 labbook_page : 45 
-The web client should look something like [Project Presentation](images/description_global_kv.png "Project")
+
+The web client should look something like [this](images/description_global_kv.png "Example of global key-val")
