@@ -2,6 +2,7 @@ Key-value pairs are a flexible way to store metadata.
 The script `Add Key Val` provides a number of ways to add key value pairs to datasets and images in OMERO.
 
 [Running the script](##Running-the-script)
+
 [Extracting k-v pairs from filenames](##Extracting-key-value-pairs-from-filenames)
 
 ## Running the script
@@ -27,4 +28,4 @@ When the script is run the key-value pairs are added to the dataset(s) and to al
 
 The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](images/result_global_kv.png)  
 
-##Extracting key value pairs from filenames
+## Extracting key value pairs from filenames
