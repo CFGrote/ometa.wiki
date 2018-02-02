@@ -22,6 +22,7 @@ For example, to add details about the lab book add the following to `Dataset Det
 	 # global key-value
 	 labbook_ID   : 10 
 	 labbook_page : 45 
+	 # end key-value
 
 The web client should look something like [this](images/description_global_kv.png).
 
@@ -30,3 +31,23 @@ When the script is run the key-value pairs are added to the dataset(s) and to al
 The key values can now be seen in the `Key-Value pairs` drop down.  For this example it should look like [this](images/result_global_kv.png)  
 
 ## Extracting key value pairs from filenames
+Key-value pairs can also be extracted from the names of the images in a dataset. 
+
+1. The script reads 'slot numbers' and keys from the `Dataset Details`.   
+2. It then chops up each file name and extracts the values to store key value pairs.
+
+
+### Rules for names of images
+To do this the file names need some structure. The rules for this script are:
+
+1. No white space in the name.
+2. The name is separated into fields by underscore (`_`). 
+3. The number of fields is the same.
+
+### Defining the rules for key-value extraction
+The rules defined in 
+
+
+
+
+
