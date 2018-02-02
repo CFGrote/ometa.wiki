@@ -1,4 +1,4 @@
-[[Home]]
+[[Scripts for metadata handling]]
 
 How to add key-value pairs from:
 * [[Adding Key Value pairs]]
