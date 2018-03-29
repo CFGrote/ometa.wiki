@@ -15,7 +15,12 @@ The script `Add Key Val` provides twi ways ti add key value pairs to datasets an
 A set of key-value pairs can be added to dataset and every image contained in the data set. 
 This is useful for including metadata common to the entire data set.  For example, the dataset may be of a single organism or the temperature may be the same.
 
-To do this add the line `# global key-value` to the `Dataset Details`and below this list the key-value pairs separated by a `:` . 
+To do this:
+
+1. Select a Dataset and click on the `Dataset Details` in the General tab of the metadata pane.  Add the kay-values as follows
+	* Add the line `# global key-value` to the `Dataset Details`
+	* Below this list the key-value pairs separated by a `:` .  	You can leave empty lines or comment lines with `#`. 
+	* Finish with `# end key-value`
 
 For example, to add details about the lab book add the following to `Dataset Details` text box clicking on the edit icon [[/images/edit_icon.png|Edit]] . 
 
